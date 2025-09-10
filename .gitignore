@@ -1,0 +1,4 @@
+# fichiers inutiles
+*.log
+*.swp
+.DS_Store
